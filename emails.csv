@@ -1,0 +1,7 @@
+email_id,customer_name,customer_email,subject,message,category,urgency
+E-1001,Avery Stone,avery.stone@example.com,Question about pricing packages,"Hi, I run a small studio and would like to understand your pricing for monthly support. Could you send details about your packages?",pricing,low
+E-1002,Jordan Lee,jordan.lee@example.com,Website form is not working,"Hello, our contact form started showing an error this morning and customers cannot submit requests. Can someone help us troubleshoot it?",support,medium
+E-1003,Morgan Patel,morgan.patel@example.com,Booking a consultation,"I would like to book a consultation for next week to discuss automation options for my shop. Are you available Tuesday or Wednesday afternoon?",booking,low
+E-1004,Casey Rivera,casey.rivera@example.com,Refund request for recent order,"I need to cancel my recent service order and request a refund. The order reference is DEMO-4821.",refund,medium
+E-1005,Taylor Brooks,taylor.brooks@example.com,General question about services,"Do you work with local cafes that need help organizing customer messages and follow-ups?",general,low
+E-1006,Riley Chen,riley.chen@example.com,Urgent help needed today,"Our booking confirmation emails stopped sending and we need this fixed asap because customers are arriving without details.",support,high

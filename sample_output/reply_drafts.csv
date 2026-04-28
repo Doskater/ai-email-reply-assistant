@@ -1,0 +1,31 @@
+email_id,customer_name,customer_email,subject,email_type,priority,reply_draft
+E-1001,Avery Stone,avery.stone@example.com,Question about pricing packages,pricing,low,"Hi Avery Stone,
+
+Thank you for reaching out about our pricing options. A team member can send over the most relevant package details and answer any questions about the best fit for your needs.
+
+Best regards,"
+E-1002,Jordan Lee,jordan.lee@example.com,Website form is not working,support,medium,"Hi Jordan Lee,
+
+Thank you for letting us know about the issue you are experiencing. Please share any screenshots, error messages, or recent changes so our support team can investigate quickly.
+
+Best regards,"
+E-1003,Morgan Patel,morgan.patel@example.com,Booking a consultation,booking,low,"Hi Morgan Patel,
+
+Thank you for your interest in scheduling a booking with us. Please send your preferred dates and times, and we will confirm the earliest available option.
+
+Best regards,"
+E-1004,Casey Rivera,casey.rivera@example.com,Refund request for recent order,refund,medium,"Hi Casey Rivera,
+
+Thank you for contacting us about your refund request. Please provide your order number or booking reference so we can review the request and explain the next steps.
+
+Best regards,"
+E-1005,Taylor Brooks,taylor.brooks@example.com,General question about services,general,low,"Hi Taylor Brooks,
+
+Thank you for getting in touch with us. A team member will review your message and follow up with the right information shortly.
+
+Best regards,"
+E-1006,Riley Chen,riley.chen@example.com,Urgent help needed today,support,high,"Hi Riley Chen,
+
+Thank you for letting us know about the issue you are experiencing. We understand this is time-sensitive and will prioritize the review. Please share any screenshots, error messages, or recent changes so our support team can investigate quickly.
+
+Best regards,"

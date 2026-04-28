@@ -1,0 +1,17 @@
+AI Email Reply Assistant Report
+================================
+Total emails processed: 6
+
+Count by priority:
+- high: 1
+- low: 3
+- medium: 2
+
+Count by email_type:
+- booking: 1
+- general: 1
+- pricing: 1
+- refund: 1
+- support: 2
+
+Number of high priority emails: 1
